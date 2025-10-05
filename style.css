@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+.conatiner {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0 ,0, 0, 0.2);
+    overflow: hidden;  
+}
+
+header {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1{
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.chat-message{
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8f9f9;
+}
+
+.message{
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.user-message{
+    justify-content: flex-end;
+}
+
+.bot-message{
+    justify-content: flex-start;
+}
+
+.message-content{
+    max-width: 70%;
+    padding: 15px;
+    border-radius: 15px;
+    word-wrap: break-word;
+}
+
+.user-message.message-content{
+    background: #007bff;
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.bot-message .message-content{
+    background: white;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    border-bottom-left-radius: 5px;
+}
+
+.input-area{
+    padding: 20px;
+    background: white;
+    border-top: 1px solid #e0e0e0;
+}
+
+.upload-section{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.text-input-section{
+    display: flex;
+    gap: 10px;
+}
+
+#user-input{
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.35;
+}
+
+#user-input:focus{
+    border-color: #007bff;
+}
+
+.btn{
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn.primary{
+    background: #007bff;
+    color: white;
+}
+
+.btn.primary.hover{
+    background: #6c757c;
+}
+
+.btn.secondary{
+    background: #6c757d;
+    color: white;
+}
+
+.btn.secondary:hover{
+    background: #545b62;
+}
+
+#file-name{
+    color: #666;
+    font-style: italic;
+}
+
+.image.preview{
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+

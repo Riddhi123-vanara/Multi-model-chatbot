@@ -1,0 +1,10 @@
+google-generativeai
+pillow
+python-dotenv
+flask
+requests
+base64
+io 
+Pillow>=9.0.0
+a1b2c3d4e5f6...
+GOOGLE_API_KEY=AIzaSyC0NsDLaq5IAglCW1Qg43Ux9t5PDwsxOEo
